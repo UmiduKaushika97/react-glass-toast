@@ -1,0 +1,44 @@
+.glass-toast {
+  position: fixed;
+  padding: 20px 80px;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-size: 18px;
+  box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+  z-index: 9999;
+  animation: fadeIn 0.3s ease-in-out;
+  overflow: hidden;
+
+}
+
+/* Positioning */
+.top-right { top: 20px; right: 20px; }
+.top-left { top: 20px; left: 20px; }
+.bottom-right { bottom: 20px; right: 20px; }
+.bottom-left { bottom: 20px; left: 20px; }
+.center { top: 50%; left: 50%; transform: translate(-50%, -50%); }
+
+/* Toast types */
+.success { background: rgba(0, 128, 0, 0.2); color: #0f5132; border-left: 0px solid #198754; }
+.warning { background: rgba(255, 255, 0, 0.2); color: #664d03; border-left: 0px solid #ffc107; }
+.error { background: rgba(255, 0, 0, 0.2); color: #842029; border-left: px solid #dc3545; }
+
+/* Progress bar */
+.toast-progress {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 4px;
+  transition: width 0.01s linear;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
